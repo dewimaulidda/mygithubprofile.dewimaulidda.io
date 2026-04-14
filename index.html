@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Portofolio — Dewi Maulidda</title>
+
+  <!-- Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Navigasi utama">
+      <a class="brand" href="#beranda">Dewi Maulidda</a>
+
+      <button class="nav-toggle" aria-label="Buka menu" aria-expanded="false">
+        <span class="hamburger"></span>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#beranda" class="nav-link active">Beranda</a></li>
+        <li><a href="#tentang" class="nav-link">Tentang</a></li>
+        <li><a href="#pengalaman" class="nav-link">Pengalaman</a></li>
+        <li><a href="#kontak" class="nav-link">Kontak</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Beranda / Hero -->
+    <section id="beranda" class="hero container reveal">
+      <div class="hero-text">
+        <h1 class="name">Dewi Maulidda</h1>
+        <p class="role">Mahasiswa Sistem Informasi — Universitas Komputama Cilacap</p>
+        <p class="lead">Saya tertarik pada pengembangan sistem informasi, analisis data ringan, dan solusi berbasis web untuk kampus dan komunitas.</p>
+        <div class="hero-cta">
+          <a href="#kontak" class="btn btn-primary">Hubungi Saya</a>
+          <button class="btn btn-ghost" id="copy-email">dewimaulidda.085150001218@gmail.com</button>
+        </div>
+      </div>
+
+      <div class="hero-card" aria-hidden="true">
+        <div class="profile-badge">
+          <span class="initials">DM</span>
+        </div>
+        <div class="floating-accent"></div>
+      </div>
+    </section>
+
+    <!-- Tentang -->
+    <section id="tentang" class="about container reveal">
+      <h2>Tentang Saya</h2>
+      <div class="about-grid">
+        <div class="about-left">
+          <p>Saya seorang mahasiswa jurusan S1 Program Studi Sistem Informasi Fakultas Sains dan Teknologi Universitas Komputama angkatan 2025/2026. Saya memiliki pengalaman dalam bidang perencanaan program, penyusunan dokumen anggaran, administrasi kegiatan, serta pengembangan website sederhana.</p>
+          <ul class="meta">
+            <li><strong>Universitas:</strong> Universitas Komputama Cilacap</li>
+            <li><strong>Program Studi:</strong> Sistem Informasi</li>
+            <li><strong>Email:</strong> <a href="mailto:dewimaulidda.085150001218@gmail.com">dewimaulidda.085150001218@gmail.com</a></li>
+          </ul>
+        </div>
+        <div class="about-right">
+          <h3>Keahlian</h3>
+          <div class="skills">
+            <span class="skill">HTML & CSS</span>
+            <span class="skill">JavaScript</span>
+            <span class="skill">Basis Data</span>
+            <span class="skill">Analisis Sistem</span>
+            <span class="skill">Git</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pengalaman -->
+    <section id="pengalaman" class="experience container reveal">
+      <h2>Pengalaman</h2>
+      <div class="timeline">
+        <article class="timeline-item">
+          <time>2025 — Sekarang</time>
+          <h4>Mahasiswa Sistem Informasi</h4>
+          <p>Mengerjakan proyek mata kuliah terkait sistem informasi dan aplikasi web. Aktif dalam kelompok studi dan kegiatan praktikum.</p>
+        </article>
+
+        <article class="timeline-item">
+          <time>2026</time>
+          <h4>Proyek Kampus — Prototype Aplikasi</h4>
+          <p>Membuat prototype pengelolaan data menggunakan HTML/CSS/JS dan SQLite untuk demo konsep.</p>
+        </article>
+
+        <article class="timeline-item">
+          <time>2024</time>
+          <h4>Organisasi Karang Taruna Tangguh Desa Madusari</h4>
+          <p>Terlibat dalam kegiatan kepemudaan dan kemasyarakatan: dukungan acara, dokumentasi, dan pelaksanan kegiatan.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Kontak -->
+    <section id="kontak" class="contact container reveal">
+      <h2>Kontak</h2>
+      <div class="contact-grid">
+        <div class="contact-form">
+          <p>Untuk kerja sama atau pertanyaan, kirim pesan melalui formulir ini atau langsung email ke <strong><a href="mailto:dewimaulidda.085150001218@gmail.com">dewimaulidda.085150001218@gmail.com</a></strong>.</p>
+
+          <form id="contactForm">
+            <label>
+              Nama
+              <input type="text" name="name" placeholder="Dewi Maulidda" required>
+            </label>
+            <label>
+              Email
+              <input type="email" name="email" placeholder="dewimaulidda.085150001218@gmail.com" required>
+            </label>
+            <label>
+              Pesan
+              <textarea name="message" rows="5" placeholder="Tulis pesan..." required></textarea>
+            </label>
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary">Kirim</button>
+              <button type="button" class="btn btn-ghost" id="mailto-me">Buka di Email</button>
+            </div>
+          </form>
+        </div>
+
+        <aside class="contact-info">
+          <div class="card">
+            <h3>Info</h3>
+            <p><strong>Nama:</strong> Dewi Maulidda</p>
+            <p><strong>Program Studi:</strong> Sistem Informasi</p>
+            <p><strong>Universitas:</strong> Universitas Komputama Cilacap</p>
+            <p><strong>Email:</strong> <a href="mailto:dewimaulidda.085150001218@gmail.com">dewimaulidda.085150001218@gmail.com</a></p>
+          </div>
+
+          <div class="card">
+            <h3>Social (contoh)</h3>
+            <p>Tambahkan LinkedIn/GitHub Anda di sini jika ada.</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <div id="toast" role="status" aria-live="polite" class="toast" hidden></div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Dewi Maulidda — Mahasiswa Sistem Informasi · Universitas Komputama Cilacap</p>
+    </div>
+  </footer>
+</body>
+</html>
